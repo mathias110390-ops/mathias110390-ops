@@ -1,6 +1,6 @@
 # David Gómez Segredo
 
-Fisheries data analyst in Venezuela. I work on data, stock assessment and compliance for Caribbean tuna, billfish and spiny lobster fisheries.
+Fleet monitoring and compliance analytics for tuna and Caribbean fisheries, from dockside records to satellite data. Based in Venezuela.
 
 I have spent 13 years in the field and in management: 8 in Los Roques, 2 in La Guaira and 3 at the fisheries ministry headquarters in Caracas. I have done sampling, inspections, censuses and work with fishing communities, and I have coordinated teams, permits and regulations. Because of that work in the field, I know what a landing record looks like when it is wrong, and most of my analysis starts there.
 
@@ -26,4 +26,4 @@ R scripts that run from one command and audit the national industrial tuna fleet
 
 mathias110390@gmail.com · [CV (Spanish)](CV_David_Gomez_Segredo_ES_publico.pdf)
 
-Open to consulting and remote work on fisheries data, fleet monitoring and compliance, fishery improvement projects, and livelihood programs for fishing communities.
+Open to consulting and remote work on fleet monitoring, IUU compliance, traceability and fishery improvement projects.
