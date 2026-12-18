@@ -16,6 +16,9 @@ An R/Shiny app that converts landed biomass into number of fish for blue marlin,
 **Fleet audit pipeline** ([code](https://github.com/mathias110390-ops/fleet-audit-demo))
 R scripts that audit an industrial tuna fleet from four buttons: trip records against set logs, fuel in the tank, vessel category by total engine power, positions on land, and AIS activity from Global Fishing Watch. I use it with real data at work. The public demo runs the same scripts on a made-up fleet with 8 problems planted on purpose, and the README shows where each one is caught.
 
+**ICCAT and IATTC catch explorer** ([live page](https://mathias110390-ops.github.io/iccat-iattc-explorer/) · [code](https://github.com/mathias110390-ops/iccat-iattc-explorer))
+A web page to explore the public nominal catch data of ICCAT (Atlantic, 1950 to 2024) and IATTC (eastern Pacific, 1918 to 2025) by country, species, gear and year, and to compare the same species in both oceans. R scripts download the official files and prepare the data, so anyone can update it.
+
 ## Certifications
 
 - Ecosystem Approach to Fisheries; Sustainable Tuna Fisheries Management, FAO eLearning Academy (2026)
