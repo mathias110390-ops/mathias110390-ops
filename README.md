@@ -11,7 +11,7 @@ I have spent 13 years in the field and in management: 8 in Los Roques, 2 in La G
 ## Projects
 
 **Fishing Removal Calculator** ([code](https://github.com/mathias110390-ops/fishing-removal-calculator) · [live app](https://e8jvsj-david-gomez.shinyapps.io/calculadora-remocion-zona-central/))
-An R/Shiny app that converts landed biomass into number of fish for blue marlin, white marlin, sailfish and skipjack in Venezuela's central zone. It uses local biometric data (4,074 measured fish) instead of Atlantic-wide averages, and reports the uncertainty of each estimate.
+An R/Shiny app that converts landed biomass into number of fish for blue marlin, white marlin, sailfish and skipjack in Venezuela's central zone. It uses local biometric data (17,735 measured fish, 2024 to 2026) instead of Atlantic-wide averages, reports the uncertainty of each estimate, and estimates fish length from weight.
 
 **Fleet audit pipeline** ([code](https://github.com/mathias110390-ops/fleet-audit-demo))
 R scripts that audit an industrial tuna fleet from four buttons: trip records against set logs, fuel in the tank, vessel category by total engine power, positions on land, and AIS activity from Global Fishing Watch. I use it with real data at work. The public demo runs the same scripts on a made-up fleet with 8 problems planted on purpose, and the README shows where each one is caught.
