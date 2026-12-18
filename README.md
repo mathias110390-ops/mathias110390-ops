@@ -13,8 +13,8 @@ I have spent 13 years in the field and in management: 8 in Los Roques, 2 in La G
 **Fishing Removal Calculator** ([code](https://github.com/mathias110390-ops/fishing-removal-calculator) · [live app](https://e8jvsj-david-gomez.shinyapps.io/calculadora-remocion-zona-central/))
 An R/Shiny app that converts landed biomass into number of fish for blue marlin, white marlin, sailfish and skipjack in Venezuela's central zone. It uses local biometric data (4,074 measured fish) instead of Atlantic-wide averages, and reports the uncertainty of each estimate.
 
-**Industrial fleet audit pipeline** (internal, demo version in preparation)
-R scripts that run from one command and audit the national industrial tuna fleet. They take the SIRENA landing records and set logs, check vessel categories against total engine power, compute fuel per nautical mile, sort trips into Caribbean, Atlantic or mixed, and produce the same set of reports and vessel files every time. They also use Global Fishing Watch data to check gear type. The data belongs to the ministry, so the public version will run on a made-up fleet.
+**Fleet audit pipeline** ([code](https://github.com/mathias110390-ops/fleet-audit-demo))
+R scripts that audit an industrial tuna fleet from four buttons: trip records against set logs, fuel in the tank, vessel category by total engine power, positions on land, and AIS activity from Global Fishing Watch. I use it with real data at work. The public demo runs the same scripts on a made-up fleet with 8 problems planted on purpose, and the README shows where each one is caught.
 
 ## Certifications
 
