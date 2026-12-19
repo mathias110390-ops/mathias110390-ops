@@ -22,6 +22,9 @@ A web page to explore the public nominal catch data of ICCAT (Atlantic, 1950 to 
 **Yellowfin CPUE index, eastern Pacific purse seine** ([code](https://github.com/mathias110390-ops/iattc-yft-cpue))
 A standardized catch-per-set index for yellowfin tuna in dolphin-associated sets, 1975 to 2025, built in R with a delta-lognormal model (year, month and area) on IATTC public data. A second part looks at the Venezuelan flag: about 6% of the sets and 11% of the yellowfin in the last ten years.
 
+**Longline fishing and ocean conditions in the Caribbean, 2020 to 2025** ([interactive map](https://mathias110390-ops.github.io/caribbean-longline-oceanography/) · [code](https://github.com/mathias110390-ops/caribbean-longline-oceanography))
+Where and when the drifting longline fleet works in the Caribbean, and in what water. It crosses Global Fishing Watch apparent fishing effort with NOAA sea surface temperature, chlorophyll-a, thermal fronts and depth, cell by cell (0.25°) and month by month. Venezuela accounts for 60% of the AIS-detected longline hours. Effort concentrates in water of 27 to 28.5 °C, 0.15 to 0.8 mg/m³ chlorophyll and 2,000 to 5,000 m depth. In leave-one-year-out tests the environment predicts where effort will be (AUC 0.85) as well as the fleet's own habits (0.86), and both together reach 0.93.
+
 ## Certifications
 
 - Ecosystem Approach to Fisheries; Sustainable Tuna Fisheries Management, FAO eLearning Academy (2026)
